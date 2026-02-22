@@ -2,6 +2,8 @@
 
 ![FORGE Premium Gym](/gym-next/public/assets/trainer-1.png)
 
+**🔴 Live Demo: [https://forge-premium-gym.vercel.app/](https://forge-premium-gym.vercel.app/)**
+
 A sleek, high-performance web application for a modern premium fitness club. This project was originally designed as a static HTML/CSS/JS site and has been fully converted into a dynamic **Next.js 15 (App Router)** application.
 
 ## 🚀 Features
